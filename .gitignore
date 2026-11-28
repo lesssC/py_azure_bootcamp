@@ -8,3 +8,10 @@ __pycache__/
 # Azure CLI and editor files
 .azure/
 .vscode/
+
+# Laboratorios
+.pytest_cache/
+spark-warehouse/
+metastore_db/
+labs/lab03_mapreduce/datos/ofertas_grande.csv
+

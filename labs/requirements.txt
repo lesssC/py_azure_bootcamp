@@ -1,0 +1,6 @@
+# Dependencias de los laboratorios y de las pruebas (además de src/requirements.txt).
+pytest>=8,<10
+pyyaml>=6,<7
+prometheus_client>=0.20,<1
+# Opcional: Spark se ejecuta en contenedor (labs/lab03_mapreduce/Dockerfile.spark).
+# En Linux/macOS también puede instalarse localmente:  pip install "pyspark>=4.0,<5"

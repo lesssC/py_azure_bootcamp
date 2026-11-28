@@ -1,0 +1,201 @@
+id,titulo,habilidad,fuente,distrito,requisitos,pago_diario
+1,Pintor de fachadas,pintura,Municipalidad,Carabayllo,medio tiempo,105
+2,Lavado de vehículos,limpieza,Parroquia,Ventanilla,sin experiencia,50
+3,Pintor de fachadas,pintura,Bodega / Mercado,Ventanilla,fines de semana,90
+4,Ayudante de menú,cocina,CETPRO,San Juan de Lurigancho,"disponibilidad inmediata, taller gratuito",50
+5,Ayudante de albañil,construccion,Bodega / Mercado,Puente Piedra,"fines de semana, horario de mañanas",85
+6,Empastador de drywall,pintura,CETPRO,San Juan de Lurigancho,"disponibilidad inmediata, ganas de trabajar",100
+7,Lavado de vehículos,limpieza,Parroquia,Carabayllo,"taller gratuito, fines de semana",100
+8,Limpieza de oficinas,limpieza,Parroquia,Ventanilla,"taller gratuito, sin experiencia, mayores de 18 años",60
+9,Empastador de drywall,pintura,Municipalidad,Carabayllo,"medio tiempo, disponibilidad inmediata, fines de semana",60
+10,Promotor de ventas,ventas,Bodega / Mercado,Ventanilla,"fines de semana, taller gratuito, trabajo en equipo",100
+11,Ayudante de albañil,construccion,Municipalidad,Ventanilla,"disponibilidad inmediata, mayores de 18 años",85
+12,Taller de electricidad,electricidad,Bodega / Mercado,Comas,"medio tiempo, fines de semana, taller gratuito",95
+13,Ayudante de menú,cocina,Parroquia,Ventanilla,"fines de semana, disponibilidad inmediata, sin experiencia",85
+14,Ayudante electricista,electricidad,Bodega / Mercado,Ventanilla,"taller gratuito, trabajo en equipo, fines de semana",65
+15,Repartidor con ventas,ventas,Parroquia,Carabayllo,"trabajo en equipo, fines de semana, experiencia práctica",55
+16,Pastelero aprendiz,cocina,Parroquia,Comas,"sin experiencia, ganas de trabajar",40
+17,Repartidor con ventas,ventas,Municipalidad,Carabayllo,"mayores de 18 años, medio tiempo, ganas de trabajar",45
+18,Limpieza de oficinas,limpieza,CETPRO,Comas,experiencia práctica,115
+19,Encofrador aprendiz,construccion,Pyme local,Pachacamac,"medio tiempo, horario de mañanas",120
+20,Taller de electricidad,electricidad,Parroquia,Comas,medio tiempo,85
+21,Limpieza de oficinas,limpieza,Parroquia,Comas,"mayores de 18 años, disponibilidad inmediata, sin experiencia",55
+22,Promotor de ventas,ventas,Bodega / Mercado,San Juan de Lurigancho,"experiencia práctica, sin experiencia, taller gratuito",120
+23,Vendedor de mercado,ventas,CETPRO,Ventanilla,"ganas de trabajar, fines de semana",110
+24,Lavado de vehículos,limpieza,Pyme local,Comas,"taller gratuito, mayores de 18 años, disponibilidad inmediata",90
+25,Repartidor con ventas,ventas,Pyme local,Carabayllo,"disponibilidad inmediata, sin experiencia, mayores de 18 años",65
+26,Empastador de drywall,pintura,Municipalidad,Ate,"mayores de 18 años, fines de semana",40
+27,Pastelero aprendiz,cocina,Municipalidad,Pachacamac,"horario de mañanas, medio tiempo, taller gratuito",100
+28,Ayudante electricista,electricidad,Municipalidad,Villa El Salvador,disponibilidad inmediata,85
+29,Ayudante de menú,cocina,Pyme local,Puente Piedra,"fines de semana, disponibilidad inmediata",85
+30,Promotor de ventas,ventas,CETPRO,Ventanilla,"ganas de trabajar, taller gratuito",120
+31,Taller de electricidad,electricidad,Pyme local,Pachacamac,ganas de trabajar,110
+32,Ayudante de albañil,construccion,Parroquia,Comas,experiencia práctica,65
+33,Instalador de luminarias,electricidad,Municipalidad,Pachacamac,medio tiempo,80
+34,Lavado de vehículos,limpieza,Pyme local,Puente Piedra,"trabajo en equipo, taller gratuito, horario de mañanas",55
+35,Taller de electricidad,electricidad,Parroquia,Comas,sin experiencia,95
+36,Peón de obra,construccion,Bodega / Mercado,San Juan de Lurigancho,"medio tiempo, ganas de trabajar",85
+37,Taller de electricidad,electricidad,CETPRO,Puente Piedra,sin experiencia,105
+38,Ayudante electricista,electricidad,Bodega / Mercado,Ate,mayores de 18 años,40
+39,Taller de electricidad,electricidad,Bodega / Mercado,San Juan de Lurigancho,"fines de semana, sin experiencia",100
+40,Instalador de luminarias,electricidad,Pyme local,Ventanilla,"ganas de trabajar, experiencia práctica",120
+41,Ayudante de albañil,construccion,Parroquia,Puente Piedra,"sin experiencia, disponibilidad inmediata",40
+42,Instalador de luminarias,electricidad,CETPRO,Puente Piedra,"ganas de trabajar, trabajo en equipo, disponibilidad inmediata",90
+43,Operario de limpieza,limpieza,Municipalidad,San Juan de Lurigancho,taller gratuito,45
+44,Peón de obra,construccion,Pyme local,Carabayllo,sin experiencia,60
+45,Limpieza de oficinas,limpieza,Municipalidad,Puente Piedra,disponibilidad inmediata,60
+46,Ayudante electricista,electricidad,Parroquia,Villa El Salvador,disponibilidad inmediata,75
+47,Asistente de cocina,cocina,Municipalidad,Ate,"taller gratuito, medio tiempo, disponibilidad inmediata",80
+48,Asistente de cocina,cocina,Bodega / Mercado,Ate,"taller gratuito, fines de semana",105
+49,Ayudante electricista,electricidad,Pyme local,Carabayllo,taller gratuito,45
+50,Encofrador aprendiz,construccion,CETPRO,San Juan de Lurigancho,"taller gratuito, experiencia práctica, sin experiencia",40
+51,Peón de obra,construccion,Parroquia,Ate,taller gratuito,60
+52,Ayudante de albañil,construccion,CETPRO,Pachacamac,"trabajo en equipo, experiencia práctica, mayores de 18 años",95
+53,Ayudante electricista,electricidad,Parroquia,Ventanilla,"medio tiempo, trabajo en equipo, mayores de 18 años",65
+54,Ayudante de albañil,construccion,Pyme local,Ventanilla,experiencia práctica,120
+55,Ayudante de albañil,construccion,Bodega / Mercado,Comas,trabajo en equipo,95
+56,Lavado de vehículos,limpieza,CETPRO,Comas,"ganas de trabajar, sin experiencia, mayores de 18 años",85
+57,Operario de limpieza,limpieza,Parroquia,Villa El Salvador,"taller gratuito, horario de mañanas, ganas de trabajar",50
+58,Pastelero aprendiz,cocina,Parroquia,San Juan de Lurigancho,"trabajo en equipo, medio tiempo, sin experiencia",70
+59,Ayudante de menú,cocina,CETPRO,Puente Piedra,"horario de mañanas, disponibilidad inmediata",70
+60,Encofrador aprendiz,construccion,Bodega / Mercado,Ventanilla,"experiencia práctica, taller gratuito",65
+61,Encofrador aprendiz,construccion,Bodega / Mercado,Comas,"taller gratuito, horario de mañanas",65
+62,Ayudante de pintura,pintura,Municipalidad,Ate,"ganas de trabajar, experiencia práctica",85
+63,Pastelero aprendiz,cocina,Pyme local,Pachacamac,ganas de trabajar,90
+64,Promotor de ventas,ventas,Bodega / Mercado,Villa El Salvador,"medio tiempo, trabajo en equipo",55
+65,Ayudante electricista,electricidad,Parroquia,Carabayllo,"taller gratuito, mayores de 18 años, experiencia práctica",110
+66,Limpieza de oficinas,limpieza,Bodega / Mercado,Carabayllo,fines de semana,85
+67,Instalador de luminarias,electricidad,Pyme local,Comas,"disponibilidad inmediata, taller gratuito",90
+68,Instalador de luminarias,electricidad,Parroquia,Villa El Salvador,"horario de mañanas, mayores de 18 años",110
+69,Pastelero aprendiz,cocina,CETPRO,San Juan de Lurigancho,"medio tiempo, disponibilidad inmediata",70
+70,Ayudante de menú,cocina,Municipalidad,Comas,"trabajo en equipo, experiencia práctica",55
+71,Ayudante electricista,electricidad,Parroquia,Puente Piedra,taller gratuito,80
+72,Ayudante de menú,cocina,Pyme local,Carabayllo,"trabajo en equipo, fines de semana",100
+73,Promotor de ventas,ventas,Municipalidad,San Juan de Lurigancho,"disponibilidad inmediata, experiencia práctica, ganas de trabajar",115
+74,Encofrador aprendiz,construccion,Municipalidad,Pachacamac,"experiencia práctica, medio tiempo",45
+75,Repartidor con ventas,ventas,Pyme local,Ate,"taller gratuito, trabajo en equipo",60
+76,Instalador de luminarias,electricidad,Municipalidad,Villa El Salvador,"fines de semana, experiencia práctica",40
+77,Ayudante de pintura,pintura,Bodega / Mercado,Puente Piedra,"sin experiencia, mayores de 18 años",110
+78,Limpieza de oficinas,limpieza,Municipalidad,San Juan de Lurigancho,taller gratuito,70
+79,Operario de limpieza,limpieza,Bodega / Mercado,Comas,"mayores de 18 años, fines de semana",70
+80,Lavado de vehículos,limpieza,Pyme local,Puente Piedra,medio tiempo,105
+81,Encofrador aprendiz,construccion,Municipalidad,Comas,sin experiencia,80
+82,Promotor de ventas,ventas,Pyme local,Pachacamac,"experiencia práctica, medio tiempo",95
+83,Instalador de luminarias,electricidad,Parroquia,Puente Piedra,"experiencia práctica, trabajo en equipo",45
+84,Ayudante de albañil,construccion,Pyme local,Ate,"experiencia práctica, trabajo en equipo",110
+85,Ayudante de menú,cocina,CETPRO,Villa El Salvador,"mayores de 18 años, sin experiencia",105
+86,Empastador de drywall,pintura,Municipalidad,Puente Piedra,"medio tiempo, ganas de trabajar",120
+87,Lavado de vehículos,limpieza,CETPRO,Ventanilla,"experiencia práctica, medio tiempo",65
+88,Empastador de drywall,pintura,Pyme local,Puente Piedra,"taller gratuito, disponibilidad inmediata, ganas de trabajar",70
+89,Pintor de fachadas,pintura,Pyme local,Pachacamac,"taller gratuito, medio tiempo",60
+90,Operario de limpieza,limpieza,CETPRO,Ventanilla,taller gratuito,90
+91,Instalador de luminarias,electricidad,Parroquia,Pachacamac,medio tiempo,60
+92,Peón de obra,construccion,Pyme local,Ate,"sin experiencia, trabajo en equipo, taller gratuito",65
+93,Ayudante de menú,cocina,Municipalidad,San Juan de Lurigancho,fines de semana,65
+94,Pastelero aprendiz,cocina,Bodega / Mercado,Comas,"horario de mañanas, disponibilidad inmediata, fines de semana",40
+95,Taller de electricidad,electricidad,Municipalidad,San Juan de Lurigancho,"ganas de trabajar, fines de semana, disponibilidad inmediata",60
+96,Taller de electricidad,electricidad,Municipalidad,Ate,"sin experiencia, medio tiempo",55
+97,Instalador de luminarias,electricidad,CETPRO,San Juan de Lurigancho,horario de mañanas,120
+98,Asistente de cocina,cocina,Parroquia,Villa El Salvador,horario de mañanas,75
+99,Pastelero aprendiz,cocina,Parroquia,Pachacamac,"horario de mañanas, taller gratuito",105
+100,Ayudante de albañil,construccion,Parroquia,San Juan de Lurigancho,"mayores de 18 años, trabajo en equipo, fines de semana",115
+101,Ayudante de pintura,pintura,Pyme local,Carabayllo,experiencia práctica,65
+102,Ayudante de pintura,pintura,Pyme local,Villa El Salvador,disponibilidad inmediata,40
+103,Operario de limpieza,limpieza,CETPRO,Puente Piedra,"experiencia práctica, disponibilidad inmediata, sin experiencia",115
+104,Limpieza de oficinas,limpieza,CETPRO,San Juan de Lurigancho,"horario de mañanas, ganas de trabajar",60
+105,Operario de limpieza,limpieza,CETPRO,Ventanilla,"medio tiempo, sin experiencia",90
+106,Instalador de luminarias,electricidad,Bodega / Mercado,Ventanilla,"experiencia práctica, taller gratuito",120
+107,Operario de limpieza,limpieza,CETPRO,Puente Piedra,ganas de trabajar,45
+108,Empastador de drywall,pintura,Parroquia,Carabayllo,"medio tiempo, fines de semana",115
+109,Operario de limpieza,limpieza,Pyme local,San Juan de Lurigancho,sin experiencia,55
+110,Promotor de ventas,ventas,Pyme local,Puente Piedra,sin experiencia,50
+111,Lavado de vehículos,limpieza,Bodega / Mercado,San Juan de Lurigancho,"horario de mañanas, trabajo en equipo, fines de semana",75
+112,Instalador de luminarias,electricidad,Parroquia,Pachacamac,"mayores de 18 años, taller gratuito",90
+113,Promotor de ventas,ventas,Parroquia,Pachacamac,"horario de mañanas, fines de semana, mayores de 18 años",55
+114,Limpieza de oficinas,limpieza,Municipalidad,Villa El Salvador,"taller gratuito, sin experiencia",115
+115,Ayudante de menú,cocina,Bodega / Mercado,Ventanilla,trabajo en equipo,75
+116,Limpieza de oficinas,limpieza,CETPRO,Villa El Salvador,"medio tiempo, sin experiencia, experiencia práctica",120
+117,Pastelero aprendiz,cocina,Bodega / Mercado,San Juan de Lurigancho,medio tiempo,50
+118,Operario de limpieza,limpieza,Parroquia,Villa El Salvador,ganas de trabajar,105
+119,Promotor de ventas,ventas,Pyme local,Pachacamac,trabajo en equipo,65
+120,Limpieza de oficinas,limpieza,CETPRO,Carabayllo,"horario de mañanas, sin experiencia",70
+121,Encofrador aprendiz,construccion,Municipalidad,Carabayllo,"taller gratuito, sin experiencia",95
+122,Ayudante de albañil,construccion,Municipalidad,Ate,fines de semana,45
+123,Taller de electricidad,electricidad,Pyme local,Carabayllo,"mayores de 18 años, sin experiencia",85
+124,Lavado de vehículos,limpieza,Bodega / Mercado,Ventanilla,"ganas de trabajar, taller gratuito",65
+125,Lavado de vehículos,limpieza,Municipalidad,Pachacamac,"sin experiencia, taller gratuito",95
+126,Pastelero aprendiz,cocina,Parroquia,Ventanilla,mayores de 18 años,45
+127,Pintor de fachadas,pintura,Parroquia,Carabayllo,"medio tiempo, horario de mañanas",65
+128,Asistente de cocina,cocina,Municipalidad,Pachacamac,"experiencia práctica, disponibilidad inmediata, trabajo en equipo",65
+129,Promotor de ventas,ventas,Bodega / Mercado,San Juan de Lurigancho,horario de mañanas,120
+130,Ayudante de menú,cocina,Pyme local,San Juan de Lurigancho,fines de semana,55
+131,Asistente de cocina,cocina,Parroquia,Carabayllo,"fines de semana, disponibilidad inmediata, experiencia práctica",120
+132,Taller de electricidad,electricidad,Municipalidad,Ate,"trabajo en equipo, mayores de 18 años, ganas de trabajar",100
+133,Ayudante de menú,cocina,Municipalidad,Comas,"taller gratuito, sin experiencia",40
+134,Instalador de luminarias,electricidad,Pyme local,Ventanilla,"ganas de trabajar, mayores de 18 años, fines de semana",65
+135,Lavado de vehículos,limpieza,Parroquia,Carabayllo,horario de mañanas,40
+136,Lavado de vehículos,limpieza,CETPRO,Comas,"trabajo en equipo, sin experiencia",110
+137,Limpieza de oficinas,limpieza,Pyme local,Villa El Salvador,"sin experiencia, fines de semana, ganas de trabajar",55
+138,Ayudante de menú,cocina,Parroquia,Carabayllo,"trabajo en equipo, fines de semana",110
+139,Ayudante de albañil,construccion,CETPRO,Ventanilla,"medio tiempo, disponibilidad inmediata, fines de semana",85
+140,Taller de electricidad,electricidad,Bodega / Mercado,Ate,mayores de 18 años,85
+141,Ayudante de albañil,construccion,Pyme local,San Juan de Lurigancho,ganas de trabajar,75
+142,Promotor de ventas,ventas,Municipalidad,San Juan de Lurigancho,"taller gratuito, disponibilidad inmediata, mayores de 18 años",85
+143,Lavado de vehículos,limpieza,Parroquia,Puente Piedra,"fines de semana, mayores de 18 años",65
+144,Limpieza de oficinas,limpieza,Bodega / Mercado,Pachacamac,"horario de mañanas, disponibilidad inmediata",60
+145,Vendedor de mercado,ventas,Parroquia,Ate,"trabajo en equipo, sin experiencia, experiencia práctica",85
+146,Promotor de ventas,ventas,Municipalidad,Puente Piedra,"medio tiempo, taller gratuito, experiencia práctica",95
+147,Repartidor con ventas,ventas,Pyme local,Ate,"taller gratuito, disponibilidad inmediata",100
+148,Limpieza de oficinas,limpieza,Pyme local,Villa El Salvador,"sin experiencia, ganas de trabajar",75
+149,Asistente de cocina,cocina,Parroquia,Villa El Salvador,"horario de mañanas, disponibilidad inmediata",120
+150,Ayudante de menú,cocina,Bodega / Mercado,Carabayllo,ganas de trabajar,70
+151,Promotor de ventas,ventas,Parroquia,San Juan de Lurigancho,"taller gratuito, ganas de trabajar, disponibilidad inmediata",75
+152,Ayudante electricista,electricidad,Bodega / Mercado,Carabayllo,experiencia práctica,60
+153,Repartidor con ventas,ventas,Parroquia,Carabayllo,"ganas de trabajar, mayores de 18 años, fines de semana",90
+154,Operario de limpieza,limpieza,Bodega / Mercado,Carabayllo,"mayores de 18 años, horario de mañanas",110
+155,Promotor de ventas,ventas,Municipalidad,Villa El Salvador,ganas de trabajar,40
+156,Ayudante de albañil,construccion,Parroquia,Carabayllo,"fines de semana, sin experiencia",110
+157,Vendedor de mercado,ventas,Bodega / Mercado,Ate,"horario de mañanas, disponibilidad inmediata",50
+158,Instalador de luminarias,electricidad,Municipalidad,Pachacamac,"ganas de trabajar, experiencia práctica",65
+159,Ayudante de pintura,pintura,Municipalidad,Puente Piedra,"disponibilidad inmediata, ganas de trabajar",75
+160,Taller de electricidad,electricidad,Parroquia,Carabayllo,"medio tiempo, trabajo en equipo, experiencia práctica",105
+161,Lavado de vehículos,limpieza,CETPRO,Pachacamac,"medio tiempo, taller gratuito, horario de mañanas",120
+162,Vendedor de mercado,ventas,Bodega / Mercado,Puente Piedra,"fines de semana, trabajo en equipo, disponibilidad inmediata",80
+163,Pastelero aprendiz,cocina,Municipalidad,Ventanilla,experiencia práctica,120
+164,Ayudante electricista,electricidad,CETPRO,Carabayllo,"mayores de 18 años, sin experiencia, medio tiempo",90
+165,Ayudante de albañil,construccion,Bodega / Mercado,San Juan de Lurigancho,"disponibilidad inmediata, fines de semana",100
+166,Peón de obra,construccion,CETPRO,Villa El Salvador,"fines de semana, experiencia práctica, disponibilidad inmediata",95
+167,Pintor de fachadas,pintura,Parroquia,San Juan de Lurigancho,"fines de semana, sin experiencia",95
+168,Vendedor de mercado,ventas,Bodega / Mercado,Ate,"trabajo en equipo, taller gratuito, sin experiencia",55
+169,Ayudante electricista,electricidad,CETPRO,Villa El Salvador,"trabajo en equipo, sin experiencia",70
+170,Asistente de cocina,cocina,Bodega / Mercado,Pachacamac,sin experiencia,95
+171,Lavado de vehículos,limpieza,Parroquia,Carabayllo,"medio tiempo, taller gratuito, sin experiencia",85
+172,Asistente de cocina,cocina,Parroquia,Pachacamac,ganas de trabajar,55
+173,Empastador de drywall,pintura,Parroquia,Ate,fines de semana,40
+174,Ayudante electricista,electricidad,CETPRO,Ventanilla,sin experiencia,105
+175,Taller de electricidad,electricidad,CETPRO,Comas,"disponibilidad inmediata, sin experiencia, ganas de trabajar",110
+176,Limpieza de oficinas,limpieza,Parroquia,Ventanilla,"horario de mañanas, sin experiencia, trabajo en equipo",55
+177,Ayudante de menú,cocina,Pyme local,Puente Piedra,"fines de semana, taller gratuito, horario de mañanas",70
+178,Taller de electricidad,electricidad,CETPRO,Ate,mayores de 18 años,110
+179,Promotor de ventas,ventas,CETPRO,Villa El Salvador,sin experiencia,95
+180,Lavado de vehículos,limpieza,Bodega / Mercado,Puente Piedra,"mayores de 18 años, medio tiempo, experiencia práctica",80
+181,Pintor de fachadas,pintura,Municipalidad,Carabayllo,"ganas de trabajar, mayores de 18 años, fines de semana",95
+182,Asistente de cocina,cocina,Pyme local,Pachacamac,"trabajo en equipo, ganas de trabajar, disponibilidad inmediata",80
+183,Lavado de vehículos,limpieza,Parroquia,San Juan de Lurigancho,mayores de 18 años,65
+184,Ayudante electricista,electricidad,Bodega / Mercado,Comas,"trabajo en equipo, taller gratuito, sin experiencia",95
+185,Pastelero aprendiz,cocina,CETPRO,Ventanilla,"sin experiencia, trabajo en equipo, horario de mañanas",80
+186,Vendedor de mercado,ventas,Bodega / Mercado,Pachacamac,"ganas de trabajar, trabajo en equipo",105
+187,Pintor de fachadas,pintura,CETPRO,Puente Piedra,"horario de mañanas, sin experiencia",50
+188,Ayudante electricista,electricidad,Bodega / Mercado,Pachacamac,"mayores de 18 años, taller gratuito, sin experiencia",40
+189,Taller de electricidad,electricidad,Bodega / Mercado,San Juan de Lurigancho,trabajo en equipo,115
+190,Limpieza de oficinas,limpieza,CETPRO,Pachacamac,experiencia práctica,115
+191,Ayudante de albañil,construccion,Parroquia,Ate,"experiencia práctica, medio tiempo, mayores de 18 años",80
+192,Lavado de vehículos,limpieza,Municipalidad,San Juan de Lurigancho,"taller gratuito, ganas de trabajar",40
+193,Vendedor de mercado,ventas,Bodega / Mercado,Ate,"horario de mañanas, fines de semana",100
+194,Empastador de drywall,pintura,CETPRO,Carabayllo,"ganas de trabajar, mayores de 18 años",105
+195,Pastelero aprendiz,cocina,Pyme local,Puente Piedra,fines de semana,40
+196,Ayudante de pintura,pintura,Municipalidad,Ventanilla,"horario de mañanas, disponibilidad inmediata",60
+197,Pastelero aprendiz,cocina,Municipalidad,Puente Piedra,trabajo en equipo,105
+198,Ayudante electricista,electricidad,Parroquia,Villa El Salvador,ganas de trabajar,100
+199,Vendedor de mercado,ventas,Pyme local,Ventanilla,"experiencia práctica, mayores de 18 años",90
+200,Operario de limpieza,limpieza,Pyme local,Puente Piedra,ganas de trabajar,110

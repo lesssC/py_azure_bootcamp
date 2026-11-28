@@ -1,0 +1,11 @@
+#cloud-config
+# Laboratorio 05: aprovisiona Docker y ejecuta el kiosco chambaYA al primer arranque.
+package_update: true
+packages:
+  - docker.io
+  - jq
+runcmd:
+  - systemctl enable --now docker
+  - usermod -aG docker azureuser
+  - docker run -d --name chambaya --restart unless-stopped -p 8501:8501 --memory 768m --cpus 0.75 __IMAGE__
+final_message: "chambaYA listo en el puerto 8501 tras $UPTIME segundos"

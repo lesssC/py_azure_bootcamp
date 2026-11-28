@@ -1,0 +1,17 @@
+groups:
+  - name: chambaya
+    rules:
+      - alert: LatenciaTicketAlta
+        expr: histogram_quantile(0.95, sum(rate(chambaya_ticket_latencia_segundos_bucket[1m])) by (le)) > 0.25
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "p95 de generación de tickets mayor a 250 ms"
+      - alert: ExportadorCaido
+        expr: up{job="chambaya"} == 0
+        for: 30s
+        labels:
+          severity: critical
+        annotations:
+          summary: "Prometheus no puede leer las métricas de chambaYA"

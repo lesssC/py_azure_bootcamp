@@ -1,0 +1,30 @@
+// Laboratorio 07: consultas KQL para Log Analytics (Azure Monitor)
+// Workspace creado por bicep/modules/resources.bicep: log-redsosten-<sufijo>
+
+// 1. Logs de la aplicación Streamlit en Container Apps (últimas 2 horas)
+ContainerAppConsoleLogs_CL
+| where TimeGenerated > ago(2h)
+| where ContainerAppName_s == "ca-redsosten-kiosco"
+| project TimeGenerated, RevisionName_s, Log_s
+| order by TimeGenerated desc
+
+// 2. Errores por revisión en intervalos de 5 minutos (serie temporal)
+ContainerAppConsoleLogs_CL
+| where TimeGenerated > ago(24h)
+| where Log_s has_any ("ERROR", "Traceback", "No fue posible")
+| summarize errores = count() by bin(TimeGenerated, 5m), RevisionName_s
+| render timechart
+
+// 3. Eventos del sistema: arranques, escalado de réplicas y fallos de sondas
+ContainerAppSystemLogs_CL
+| where TimeGenerated > ago(24h)
+| where Reason_s in ("ReplicaScaled", "ContainerStarted", "ProbeFailed", "ScaledObjectCheckFailed")
+| summarize eventos = count() by Reason_s, bin(TimeGenerated, 15m)
+| render columnchart
+
+// 4. Métricas de plataforma (requiere configuración de diagnóstico hacia el workspace)
+AzureMetrics
+| where TimeGenerated > ago(6h)
+| where MetricName in ("UsageNanoCores", "WorkingSetBytes", "Requests", "Replicas")
+| summarize promedio = avg(Average), maximo = max(Maximum) by MetricName, bin(TimeGenerated, 5m)
+| render timechart

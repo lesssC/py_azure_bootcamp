@@ -11,6 +11,29 @@ Document Intelligence extrae el texto y un agente de Azure OpenAI relaciona la
 habilidad del joven con hasta tres oportunidades. El resultado se puede
 imprimir como ticket o enviar por SMS en una evolución posterior.
 
+## Laboratorios del curso de nube
+
+Cada tema del curso tiene su guía de laboratorio, con chambaYA como caso de
+estudio:
+
+| Lab | Tema | Guía |
+|---|---|---|
+| 01 | Fundamentos y componentes del contenedor | [labs/lab01_contenedores](labs/lab01_contenedores/GUIA.md) |
+| 02 | Multi-contenedor y Kubernetes | [labs/lab02_multicontenedor_k8s](labs/lab02_multicontenedor_k8s/GUIA.md) |
+| 03 | DFS, MapReduce, Hadoop y Spark | [labs/lab03_mapreduce](labs/lab03_mapreduce/GUIA.md) |
+| 04 | Redes virtuales, topologías, privada/pública | [labs/lab04_redes](labs/lab04_redes/GUIA.md) |
+| 05 | Máquinas virtuales | [labs/lab05_vm](labs/lab05_vm/GUIA.md) |
+| 06 | Orquestación y gestión de nubes | [labs/lab06_orquestacion](labs/lab06_orquestacion/GUIA.md) |
+| 07 | Monitoreo, TSDB, visualización y métricas | [labs/lab07_monitoreo](labs/lab07_monitoreo/GUIA.md) |
+| 08 | Escalabilidad y elasticidad | [labs/lab08_escalabilidad](labs/lab08_escalabilidad/GUIA.md) |
+| 09 | Planificación (scheduling) | [labs/lab09_scheduling](labs/lab09_scheduling/GUIA.md) |
+
+```powershell
+pip install -r src\requirements.txt -r labs\requirements.txt
+python -m pytest -m "not docker"   # aplicación y laboratorios, sin contenedores
+python -m pytest -m docker         # integración con Docker (más lenta)
+```
+
 ## Los cinco temas del bootcamp
 
 1. **Agentes de IA / Azure AI Foundry:** matching semántico sobre el catálogo y

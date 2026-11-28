@@ -1,0 +1,34 @@
+name: Pruebas de laboratorios
+
+# Laboratorio 06: orquestación de flujos de trabajo (CI) con GitHub Actions.
+# No despliega nada en Azure; solo valida código, manifiestos y plantillas.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar dependencias
+        run: |
+          sudo apt-get update && sudo apt-get install -y --no-install-recommends unixodbc
+          pip install -r src/requirements.txt -r labs/requirements.txt
+      - name: Validar plantillas Bicep
+        run: |
+          az bicep install
+          for f in bicep/main.bicep labs/lab04_redes/hub_spoke.bicep labs/lab05_vm/vm.bicep; do
+            az bicep build --file "$f" --stdout > /dev/null
+          done
+      - name: Ejecutar pruebas
+        run: python -m pytest -m "not docker" -v

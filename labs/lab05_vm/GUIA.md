@@ -41,15 +41,22 @@ $miIp = (Invoke-RestMethod https://api.ipify.org) + "/32"
 az bicep build --file labs\lab05_vm\vm.bicep --stdout | Out-Null
 ```
 
-3. Despliegue (la VM B1s cabe en los créditos de estudiante; la plantilla programa apagado diario a las 22:00):
+3. Despliegue (la plantilla programa apagado diario a las 22:00).
+   Las suscripciones Azure for Students solo permiten algunas regiones y no siempre hay capacidad para todos los tamaños. Antes de crear la VM, valide la combinación de región y tamaño; en este laboratorio funcionó `northcentralus` con `Standard_B2ats_v2`:
 
 ```powershell
-az group create -n rg-lab05-vm -l eastus2
-az deployment group create -g rg-lab05-vm -f labs\lab05_vm\vm.bicep `
+az group create -n rg-lab05-vm -l westus
+az deployment group validate -g rg-lab05-vm -f labs\lab05_vm\vm.bicep `
+  -p location=northcentralus vmSize=Standard_B2ats_v2 `
+  -p adminPublicKey="$(Get-Content $HOME\.ssh\lab05.pub)" allowedSshCidr=$miIp --query properties.provisioningState
+az deployment group create -g rg-lab05-vm -n vm -f labs\lab05_vm\vm.bicep `
+  -p location=northcentralus vmSize=Standard_B2ats_v2 `
   -p adminPublicKey="$(Get-Content $HOME\.ssh\lab05.pub)" allowedSshCidr=$miIp `
   -p containerImage=mcr.microsoft.com/k8se/quickstart:latest `
   --query properties.outputs
 ```
+
+Si la validación responde `SkuNotAvailable` (sin capacidad), `RequestDisallowedByAzure` (región no permitida) o `QuotaExceeded` (sin cupo de vCPU), pruebe otra combinación. `az vm list-usage -l <region> -o table` muestra el cupo por familia de tamaños.
 
 Para ejecutar chambaYA, publique `chambaya:lab` en su ACR o Docker Hub y pase esa imagen en `containerImage`.
 
@@ -64,7 +71,7 @@ ssh -i $HOME\.ssh\lab05 azureuser@$fqdn "cloud-init status --wait; docker ps; np
 
 ```powershell
 az vm list-vm-resize-options -g rg-lab05-vm -n vm-lab05-chambaya -o table
-az vm resize -g rg-lab05-vm -n vm-lab05-chambaya --size Standard_B2s
+az vm resize -g rg-lab05-vm -n vm-lab05-chambaya --size Standard_B2als_v2
 ssh -i $HOME\.ssh\lab05 azureuser@$fqdn "nproc; free -h"
 ```
 

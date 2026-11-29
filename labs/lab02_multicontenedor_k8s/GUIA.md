@@ -43,10 +43,10 @@ Docker Compose orquesta varios contenedores en **un solo anfitrión**. Kubernete
 ```powershell
 docker compose -f labs\lab02_multicontenedor_k8s\docker-compose.yml up -d --build --wait
 docker compose -f labs\lab02_multicontenedor_k8s\docker-compose.yml ps
-1..6 | ForEach-Object { (Invoke-WebRequest http://localhost:8080/_stcore/health).Headers["X-Upstream"] }
+1..30 | ForEach-Object { (Invoke-WebRequest http://localhost:8080/_stcore/health -UseBasicParsing).Headers["X-Upstream"] } | Group-Object | Select-Object Name, Count
 ```
 
-La cabecera `X-Upstream` alterna entre las IP de las dos réplicas: Nginx balancea usando el DNS interno de Docker.
+La cabecera `X-Upstream` muestra que las peticiones se reparten entre las IP de las dos réplicas. Nginx resuelve el nombre `kiosco` con el DNS interno de Docker, que devuelve ambas direcciones; el reparto no es estrictamente alterno.
 Abra `http://localhost:8080` y genere un ticket.
 
 Compruebe el aislamiento de la red interna (`internal: true`):
@@ -121,7 +121,7 @@ python -m pytest -m docker -k lab02 -v  # balanceo y aislamiento reales
 
 ## 5. Entregables
 
-1. Salidas de `docker compose ps`, de la alternancia de `X-Upstream` y del fallo de salida a Internet.
+1. Salidas de `docker compose ps`, del reparto de `X-Upstream` entre réplicas y del fallo de salida a Internet.
 2. Salida de `kubectl get deploy,rs,pods,svc,hpa,pdb` y del `rollout history`.
 3. Diagrama de la arquitectura desplegada: nodos, Pods, Service y flujo de una petición.
 4. Respuestas:

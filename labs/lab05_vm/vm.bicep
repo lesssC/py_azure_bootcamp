@@ -6,8 +6,8 @@
 @description('Región del despliegue.')
 param location string = resourceGroup().location
 
-@description('Tamaño de la VM. B1s/B2s son de la serie burstable (bajo costo).')
-@allowed(['Standard_B1s', 'Standard_B2s', 'Standard_D2s_v5'])
+@description('Tamaño de la VM. Las series B y Basv2 son burstable (bajo costo); use la que tenga cupo en su región.')
+@allowed(['Standard_B1s', 'Standard_B2s', 'Standard_B2ats_v2', 'Standard_B2als_v2', 'Standard_D2s_v5'])
 param vmSize string = 'Standard_B1s'
 
 @description('Usuario administrador.')
